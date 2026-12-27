@@ -23,9 +23,3 @@ cargo build --release
 ```bash
 cargo run --release
 ```
-
-## Author
-
-**ArGul**
-
-[GitHub Repository](https://github.com/ArGul-0/simple-calculator)
